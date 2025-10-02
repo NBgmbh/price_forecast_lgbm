@@ -1,10 +1,21 @@
 # File: requirements.txt
 
-pandas>=1.5
-numpy>=1.23
-aiohttp>=3.8
-scikit-learn>=1.1
-holidays>=0.28
-pytz>=2021.1
-pytest>=7.0
-pytest-asyncio>=0.20
+# Core data and numeric
+pandas==2.2.2
+numpy==1.26.4
+scikit-learn==1.5.2
+
+# HTTP / async / timezone / calendar
+aiohttp==3.10.8
+holidays==0.45
+pytz==2024.1
+
+# Gradient boosting
+lightgbm==4.5.0
+
+# Deep learning & neural forecasting
+torch==2.4.1
+pytorch-lightning==2.1.0
+neuralforecast==1.7.4
+
+
