@@ -5,9 +5,14 @@ All scripts fetch weather (Open-Meteo) and market data (SMARD / Energy-Charts) a
 
 ---
 
-## Quick TL;DR
+## Notes, caveats & tips
 
-- **Ridge** regression is used in the stacked ensemble pipeline as a meta-learner.
+- Ridge is used only in the stacked pipeline as a linear meta-learner.
+
+- Scripts use external APIs (Open-Meteo, SMARD); API responses and formats may change — watch for parsing errors.
+
+- If you want a lighter install (no PyTorch / NeuralForecast), remove torch, pytorch-lightning, and neuralforecast from requirements.txt and only run LightGBM/KNN scripts.
+
 - Models used across the repo: **KNN, Ridge, LightGBM, NHITS (NeuralForecast / PyTorch)**.
 
 ---
@@ -58,5 +63,28 @@ All scripts fetch weather (Open-Meteo) and market data (SMARD / Energy-Charts) a
 
 
 ---
+
+## Data
+
+- Historical German electricity market data: public_power_and_price_germany_iso8601.csv
+
+- Weather features are fetched from Open-Meteo
+
+- Price data fetched from SMARD in few scripts
+ 
+
+ ---
+
+## Quick start
+1. Clone to this repository: `git clone https://github.com/NBgmbh/price_forecast_lgbm`
+
+2. Create venv and install: `python -m venv .venv && source .venv/bin/activate && pip install -r requirements.txt`
+
+3. For scripts that uses nhits either use public_power_and_price_germany_iso8601.csv file or first run:  `python fetch_energyCharts_API.py` (this way script will use the updated dataset till now)
+
+---
+
+
+
 
 
