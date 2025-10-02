@@ -186,7 +186,7 @@ class PricePredictor:
 
         # save results
         forecast.to_csv(f"price_forecast_{self.config.COUNTRY_CODE}_{now.strftime('%Y%m%d_%H')}.csv")
-        df.to_csv("prediction_input_data.csv")
+        df.to_csv("forecast_input_data.csv")
 
         print("forecast generated successfully")
         return forecast
