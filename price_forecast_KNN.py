@@ -1,6 +1,5 @@
 #!/usr/bin/python3
 
-import math
 from typing import List
 from enum import Enum
 import pandas as pd
