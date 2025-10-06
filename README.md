@@ -9,7 +9,7 @@ All scripts fetch weather (Open-Meteo) and market data (SMARD / Energy-Charts) a
 
 - Ridge is used only in the stacked pipeline as a linear meta-learner.
 
-- Scripts use external APIs (Open-Meteo, SMARD); API responses and formats may change — watch for parsing errors.
+- Scripts use external APIs (Open-Meteo, SMARD), API responses and formats may change,  watch for parsing errors.
 
 - If you want a lighter install (no PyTorch / NeuralForecast), remove torch, pytorch-lightning, and neuralforecast from requirements.txt and only run LightGBM/KNN scripts.
 
